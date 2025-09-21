@@ -1,0 +1,197 @@
+Lab -01
+
+$ which $SHELL
+mkdir asraful
+cd asraful --> create folder 
+pwd --> 
+ls -l --> show list
+history -> show command history
+
+
+nano file_name.sh --> create file 
+write command ; jegula loop er moto calate parbo
+ctrl+o --> file save
+ctrl+x --> exit directory 
+ls -l --> show list
+$ ./script.sh --> Run loop command 
+
+
+final output:
+
+
+lab3-pc-15@DESKTOP-1AIB7DC MINGW64 /d/CS-D-77-120017/CSE-310/asraful
+$ nano script.sh
+
+lab3-pc-15@DESKTOP-1AIB7DC MINGW64 /d/CS-D-77-120017/CSE-310/asraful
+$ ls -l
+total 1
+-rwxr-xr-x 1 lab3-pc-15 197121 34 May 18 12:41 script.sh*
+
+lab3-pc-15@DESKTOP-1AIB7DC MINGW64 /d/CS-D-77-120017/CSE-310/asraful
+$ ./script.sh
+total 1
+-rwxr-xr-x 1 lab3-pc-15 197121 34 May 18 12:41 script.sh
+/d/CS-D-77-120017/CSE-310/asraful
+Sun May 18 12:44:58 BST 2025
+
+lab3-pc-15@DESKTOP-1AIB7DC MINGW64 /d/CS-D-77-120017/CSE-310/asraful
+$ ^C
+
+lab3-pc-15@DESKTOP-1AIB7DC MINGW64 /d/CS-D-77-120017/CSE-310/asraful
+$ ./script.sh
+total 1
+-rwxr-xr-x 1 lab3-pc-15 197121 34 May 18 12:41 script.sh
+/d/CS-D-77-120017/CSE-310/asraful
+Sun May 18 12:45:13 BST 2025
+
+lab3-pc-15@DESKTOP-1AIB7DC MINGW64 /d/CS-D-77-120017/CSE-310/asraful
+$ ./script.sh
+total 1
+-rwxr-xr-x 1 lab3-pc-15 197121 34 May 18 12:41 script.sh
+/d/CS-D-77-120017/CSE-310/asraful
+Sun May 18 12:45:16 BST 2025
+
+lab3-pc-15@DESKTOP-1AIB7DC MINGW64 /d/CS-D-77-120017/CSE-310/asraful
+$ ./script.sh
+total 1
+-rwxr-xr-x 1 lab3-pc-15 197121 34 May 18 12:41 script.sh
+/d/CS-D-77-120017/CSE-310/asraful
+Sun May 18 12:45:17 BST 2025
+
+lab3-pc-15@DESKTOP-1AIB7DC MINGW64 /d/CS-D-77-120017/CSE-310/asraful
+$ ./script.sh
+total 1
+-rwxr-xr-x 1 lab3-pc-15 197121 34 May 18 12:41 script.sh
+/d/CS-D-77-120017/CSE-310/asraful
+Sun May 18 12:45:18 BST 2025
+
+lab3-pc-15@DESKTOP-1AIB7DC MINGW64 /d/CS-D-77-120017/CSE-310/asraful
+$ ./script.sh
+total 1
+-rwxr-xr-x 1 lab3-pc-15 197121 34 May 18 12:41 script.sh
+/d/CS-D-77-120017/CSE-310/asraful
+Sun May 18 12:45:19 BST 2025
+lab3-pc-15@DESKTOP-1AIB7DC MINGW64 /d/CS-D-77-120017/CSE-310/asraful
+$ ./script.sh
+total 1
+-rwxr-xr-x 1 lab3-pc-15 197121 34 May 18 12:41 script.sh
+/d/CS-D-77-120017/CSE-310/asraful
+Sun May 18 12:45:19 BST 2025
+lab3-pc-15@DESKTOP-1AIB7DC MINGW64 /d/CS-D-77-120017/CSE-310/asraful
+$ ./script.sh
+total 1
+-rwxr-xr-x 1 lab3-pc-15 197121 34 May 18 12:41 script.sh
+/d/CS-D-77-120017/CSE-310/asraful
+Sun May 18 12:45:19 BST 2025
+lab3-pc-15@DESKTOP-1AIB7DC MINGW64 /d/CS-D-77-120017/CSE-310/asraful
+$ ./script.sh
+total 1
+-rwxr-xr-x 1 lab3-pc-15 197121 34 May 18 12:41 script.sh
+/d/CS-D-77-120017/CSE-310/asraful
+Sun May 18 12:45:20 BST 2025
+lab3-pc-15@DESKTOP-1AIB7DC MINGW64 /d/CS-D-77-120017/CSE-310/asraful
+$ ./script.sh
+total 1
+-rwxr-xr-x 1 lab3-pc-15 197121 34 May 18 12:41 script.sh
+/d/CS-D-77-120017/CSE-310/asraful
+Sun May 18 12:45:20 BST 2025
+
+lab3-pc-15@DESKTOP-1AIB7DC MINGW64 /d/CS-D-77-120017/CSE-310/asraful
+total 1ipt.sh
+-rwxr-xr-x 1 lab3-pc-15 197121 34 May 18 12:41 script.sh
+/d/CS-D-77-120017/CSE-310/asraful
+Sun May 18 12:45:21 BST 2025
+
+
+lab3-pc-15@DESKTOP-1AIB7DC MINGW64 /d/CS-D-77-120017/CSE-310/asraful
+total 1ipt.sh
+-rwxr-xr-x 1 lab3-pc-15 197121 34 May 18 12:41 script.sh
+/d/CS-D-77-120017/CSE-310/asraful
+
+Sun May 18 12:45:21 BST 2025
+lab3-pc-15@DESKTOP-1AIB7DC MINGW64 /d/CS-D-77-120017/CSE-310/asraful
+$ ./script.sh
+
+total 1
+-rwxr-xr-x 1 lab3-pc-15 197121 34 May 18 12:41 script.sh
+/d/CS-D-77-120017/CSE-310/asraful
+Sun May 18 12:45:21 BST 2025
+
+lab3-pc-15@DESKTOP-1AIB7DC MINGW64 /d/CS-D-77-120017/CSE-310/asraful
+$ ./script.sh
+total 1
+-rwxr-xr-x 1 lab3-pc-15 197121 34 May 18 12:41 script.sh
+/d/CS-D-77-120017/CSE-310/asraful
+Sun May 18 12:45:22 BST 2025
+lab3-pc-15@DESKTOP-1AIB7DC MINGW64 /d/CS-D-77-120017/CSE-310/asraful
+$ ./script.sh
+
+total 1
+-rwxr-xr-x 1 lab3-pc-15 197121 34 May 18 12:41 script.sh
+/d/CS-D-77-120017/CSE-310/asraful
+Sun May 18 12:45:22 BST 2025
+
+lab3-pc-15@DESKTOP-1AIB7DC MINGW64 /d/CS-D-77-120017/CSE-310/asraful
+$ ./script.sh
+total 1
+-rwxr-xr-x 1 lab3-pc-15 197121 34 May 18 12:41 script.sh
+/d/CS-D-77-120017/CSE-310/asraful
+Sun May 18 12:45:23 BST 2025
+
+lab3-pc-15@DESKTOP-1AIB7DC MINGW64 /d/CS-D-77-120017/CSE-310/asraful
+$ ./script.sh
+total 1
+-rwxr-xr-x 1 lab3-pc-15 197121 34 May 18 12:41 script.sh
+/d/CS-D-77-120017/CSE-310/asraful
+Sun May 18 12:45:39 BST 2025
+lab3-pc-15@DESKTOP-1AIB7DC MINGW64 /d/CS-D-77-120017/CSE-310/asraful
+$ ./script.sh
+total 1
+-rwxr-xr-x 1 lab3-pc-15 197121 34 May 18 12:41 script.sh
+/d/CS-D-77-120017/CSE-310/asraful
+Sun May 18 12:45:39 BST 2025
+
+lab3-pc-15@DESKTOP-1AIB7DC MINGW64 /d/CS-D-77-120017/CSE-310/asraful
+$ ./script.sh
+total 1
+-rwxr-xr-x 1 lab3-pc-15 197121 34 May 18 12:41 script.sh
+/d/CS-D-77-120017/CSE-310/asraful
+Sun May 18 12:45:39 BST 2025
+
+lab3-pc-15@DESKTOP-1AIB7DC MINGW64 /d/CS-D-77-120017/CSE-310/asraful
+$ ./script.sh
+total 1
+-rwxr-xr-x 1 lab3-pc-15 197121 34 May 18 12:41 script.sh
+/d/CS-D-77-120017/CSE-310/asraful
+Sun May 18 12:45:40 BST 2025
+lab3-pc-15@DESKTOP-1AIB7DC MINGW64 /d/CS-D-77-120017/CSE-310/asraful
+$ ./script.sh
+total 1
+-rwxr-xr-x 1 lab3-pc-15 197121 34 May 18 12:41 script.sh
+/d/CS-D-77-120017/CSE-310/asraful
+Sun May 18 12:45:40 BST 2025
+lab3-pc-15@DESKTOP-1AIB7DC MINGW64 /d/CS-D-77-120017/CSE-310/asraful
+$ ./script.sh
+total 1
+-rwxr-xr-x 1 lab3-pc-15 197121 34 May 18 12:41 script.sh
+/d/CS-D-77-120017/CSE-310/asraful
+Sun May 18 12:45:40 BST 2025
+lab3-pc-15@DESKTOP-1AIB7DC MINGW64 /d/CS-D-77-120017/CSE-310/asraful
+$ ./script.sh
+total 1
+-rwxr-xr-x 1 lab3-pc-15 197121 34 May 18 12:41 script.sh
+/d/CS-D-77-120017/CSE-310/asraful
+Sun May 18 12:45:43 BST 2025
+
+lab3-
+
+
+#! /usr/bin/bash
+
+
+var="DIU"
+echo "Hello World $var"
+
+ls -l
+pwd
+date

@@ -1,0 +1,106 @@
+--------------------------- numerical Expression ----------------------
+#!/usr/bin/bash
+
+num1=10
+sum=$(expr $num1 + 2)
+echo "The numerical Expresion Answer:  $sum"
+
+expr $num1 + 1
+expr $num1 - 1
+expr $num1 \* 10
+expr $num1 / 5
+expr $num1 % 2
+
+
+
+  GNU nano 8.2                        file.sh
+#!/usr/bin/bash
+
+num1=10
+sum=$(($num1 + 2))
+echo "The numerical Expression Answer:  $sum"
+
+
+------------------------------------- if else elif ------------------------
+
+#!/usr/bin/bash
+
+num1=70
+
+if [ $num1 -ge 80 ]
+then
+    echo "A+"
+
+elif [[ $num1 -ge 70 && $num1 -le 79 ]]
+then
+    echo "A"
+else
+    echo "Fail"
+
+fi
+
+
+------------------------------- Array -------------------------------
+
+#!/usr/bin/bash
+
+num=(0 1 2 3 4 5)
+
+echo ${num[1]}
+
+
+------------------------ while loop --------------------------------
+#!/usr/bin/bash
+
+num=1
+
+while [ $num -le 10 ]
+do
+    echo  $num
+    num=$(expr $num + 1)
+    sleep 0.5
+done
+
+------------------------ for loop ---------------------------------
+#!/usr/bin/bash
+
+for num in 1 2 3 4 5
+do
+    echo $num
+    sleep 0.5
+done
+--------------------------- for loop range ---------------------
+#!/usr/bin/bash
+
+for num in {1..5}
+do
+    echo $num
+    sleep 0.5
+done
+
+-------------------------- Array Print -----------------------
+
+#!/usr/bin/bash
+
+arr=(5 6 7 8 9)
+for num in {1..5}
+do
+    echo ${arr[num]}
+    sleep 0.5
+done
+
+----------------------------reverse print array-------------------------------------------
+
+#!/usr/bin/bash
+
+arr=(10 20 30 40 50)
+
+for num in {4..0}
+do
+    echo ${arr[num]}
+    sleep 0.5
+done
+
+
+
+

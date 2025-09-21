@@ -1,0 +1,193 @@
+sudo schmod +x s.sh --> Executable na hole 
+
+
+lab3-pc-15@DESKTOP-1AIB7DC MINGW64 /d/CS-D-77-120017/CSE-310/asraful
+$ nano sr.sh
+
+lab3-pc-15@DESKTOP-1AIB7DC MINGW64 /d/CS-D-77-120017/CSE-310/asraful
+$ ls -l
+total 2
+-rwxr-xr-x 1 lab3-pc-15 197121 64 May 18 13:05 script.sh*
+-rwxr-xr-x 1 lab3-pc-15 197121 58 May 25 12:31 sr.sh*
+
+lab3-pc-15@DESKTOP-1AIB7DC MINGW64 /d/CS-D-77-120017/CSE-310/asraful
+$ ./sr.sh
+Hello World
+Hello World
+
+lab3-pc-15@DESKTOP-1AIB7DC MINGW64 /d/CS-D-77-120017/CSE-310/asraful
+$
+
+
+
+String Dicler 
+
+#!/usr/bin/bash
+
+var="Asraful"
+
+
+echo "Hello $var"
+echo "Oii mama na please"
+
+
+
+lab3-pc-15@DESKTOP-1AIB7DC MINGW64 /d/CS-D-77-120017/CSE-310/asraful
+$ ls -l
+total 3
+-rwxr-xr-x 1 lab3-pc-15 197121 72 May 25 12:40 lab2.sh*
+-rwxr-xr-x 1 lab3-pc-15 197121 64 May 18 13:05 script.sh*
+-rwxr-xr-x 1 lab3-pc-15 197121 58 May 25 12:31 sr.sh*
+
+lab3-pc-15@DESKTOP-1AIB7DC MINGW64 /d/CS-D-77-120017/CSE-310/asraful
+$ ./lab2.sh
+bash: ./lab2.sh: cannot execute: required file not found
+
+lab3-pc-15@DESKTOP-1AIB7DC MINGW64 /d/CS-D-77-120017/CSE-310/asraful
+$ ./sr.sh
+Hello World
+Hello World
+
+lab3-pc-15@DESKTOP-1AIB7DC MINGW64 /d/CS-D-77-120017/CSE-310/asraful
+$ nano sr.sh
+
+lab3-pc-15@DESKTOP-1AIB7DC MINGW64 /d/CS-D-77-120017/CSE-310/asraful
+$ nano lab2.sh
+
+lab3-pc-15@DESKTOP-1AIB7DC MINGW64 /d/CS-D-77-120017/CSE-310/asraful
+$ ./lab2.sh
+Hello world likhbo na
+ OOI mama na please
+
+lab3-pc-15@DESKTOP-1AIB7DC MINGW64 /d/CS-D-77-120017/CSE-310/asraful
+$ nano lab2.sh
+
+lab3-pc-15@DESKTOP-1AIB7DC MINGW64 /d/CS-D-77-120017/CSE-310/asraful
+$ nano lab2.sh
+
+lab3-pc-15@DESKTOP-1AIB7DC MINGW64 /d/CS-D-77-120017/CSE-310/asraful
+$ ./lab2.sh
+./lab2.sh: line 3: var: command not found
+Hello
+Oii mama na please
+
+lab3-pc-15@DESKTOP-1AIB7DC MINGW64 /d/CS-D-77-120017/CSE-310/asraful
+$ nano lab2.sh
+
+lab3-pc-15@DESKTOP-1AIB7DC MINGW64 /d/CS-D-77-120017/CSE-310/asraful
+$ ./lab2.sh
+Hello Asraful
+Oii mama na please
+
+lab3-pc-15@DESKTOP-1AIB7DC MINGW64 /d/CS-D-77-120017/CSE-310/asraful
+$ nano lab2.sh
+
+lab3-pc-15@DESKTOP-1AIB7DC MINGW64 /d/CS-D-77-120017/CSE-310/asraful
+$ ./lab2.sh
+./lab2.sh: line 6: x+y: command not found
+
+lab3-pc-15@DESKTOP-1AIB7DC MINGW64 /d/CS-D-77-120017/CSE-310/asraful
+$ nano lab2.sh
+
+lab3-pc-15@DESKTOP-1AIB7DC MINGW64 /d/CS-D-77-120017/CSE-310/asraful
+$ expr 1+3
+1+3
+
+lab3-pc-15@DESKTOP-1AIB7DC MINGW64 /d/CS-D-77-120017/CSE-310/asraful
+$ expr 1 + 3
+4
+
+lab3-pc-15@DESKTOP-1AIB7DC MINGW64 /d/CS-D-77-120017/CSE-310/asraful
+$ expr 1 - 3
+-2
+
+lab3-pc-15@DESKTOP-1AIB7DC MINGW64 /d/CS-D-77-120017/CSE-310/asraful
+$ expr 1 * 3
+expr: syntax error: unexpected argument ‘lab2.sh’
+
+lab3-pc-15@DESKTOP-1AIB7DC MINGW64 /d/CS-D-77-120017/CSE-310/asraful
+$ expr 1 \* 3
+3
+
+lab3-pc-15@DESKTOP-1AIB7DC MINGW64 /d/CS-D-77-120017/CSE-310/asraful
+$ expr 1 \/ 3
+0
+
+lab3-pc-15@DESKTOP-1AIB7DC MINGW64 /d/CS-D-77-120017/CSE-310/asraful
+$ expr 10 \/ 3
+3
+
+lab3-pc-15@DESKTOP-1AIB7DC MINGW64 /d/CS-D-77-120017/CSE-310/asraful
+$ expr 10 % 3
+1
+
+lab3-pc-15@DESKTOP-1AIB7DC MINGW64 /d/CS-D-77-120017/CSE-310/asraful
+$
+
+
+
+Sum
+
+#!/usr/bin/bash
+
+x=1
+y=2
+
+v=$(expr $x + $y)
+echo "$v"
+
+
+All
+
+#!/usr/bin/bash
+
+x=1
+y=2
+
+v=$(expr $x + $y)
+echo "Sum $v"
+
+v=$(expr $x - $y)
+echo "Sub $v"
+
+v=$(expr $x \* $y)
+echo "Mul $v"
+
+v=$(expr $x / $y)
+echo "Div $v"
+
+
+if statement
+
+#!/usr/bin/bash
+
+v=100
+
+if [ $v -eq 10 ]
+then
+    echo "Answer is 10"
+else
+    echo "Answer is not 10"
+fi
+
+
+elif 
+
+#!/usr/bin/bash
+
+v=20
+
+if [ $v -eq 10 ]
+then
+    echo "Answer is 10"
+
+elif [ $v -eq 20 ]
+then
+    echo "Answer is 20"
+
+else
+    echo "Answer is not 10 or 20"
+fi
+
+
+write a code or program to find either number is even or odd

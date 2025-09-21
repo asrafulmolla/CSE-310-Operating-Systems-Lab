@@ -1,0 +1,15 @@
+#!/usr/bin/bash
+
+arr=(10 11 12 13 14)
+
+sum=0
+
+for num in {0..4}
+do
+    sum=$(( sum + ${arr[num]} ))
+done
+
+avg=$(expr $sum / 5)
+
+echo "Average of all elements in an array: $avg"
+
